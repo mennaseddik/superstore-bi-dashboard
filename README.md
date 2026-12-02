@@ -2,7 +2,7 @@
 
 Interactive Business Intelligence dashboard built with **Streamlit** and **Plotly**, analysing 4 years of retail sales (2014–2017).
 
-🔗 **Live app:** `PASTE-YOUR-STREAMLIT-URL-HERE`
+🔗 **Live app:** https://superstore-bi-dashboard-fqzojdwn2b9rgqchuhkty6.streamlit.app/
 
 ![Dashboard screenshot](screenshot.png)
 
